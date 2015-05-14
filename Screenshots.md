@@ -1,4 +1,3 @@
 Welcome to the watchlist wiki!
 
-![Main List](https://s3.amazonaws.com/watchlist-github/Screen+Shot+2015-03-31+at+11.23.03+PM.png)
-![Settings](https://s3.amazonaws.com/watchlist-github/Screen+Shot+2015-03-31+at+11.10.22+PM.png)
+![Main List and Settings](https://camo.githubusercontent.com/7b968c818661b550657c3f6ca43f4a4802f42ddf/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f77617463686c6973742d6769746875622f73637265656e732e706e67)
